@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Health</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Home Screen -->
+    <section id="home" class="screen active">
+        <h1>Smart Health</h1>
+        <button onclick="showScreen('emergency')">Emergency Info</button>
+        <button onclick="showScreen('aiAdvice')">AI Advice</button>
+        <button onclick="showScreen('profile')">Profile</button>
+    </section>
+
+    <!-- Profile Setup Screen -->
+    <section id="profile" class="screen">
+        <h2>Profile Setup</h2>
+        <form id="profileForm">
+            <input type="text" placeholder="Name" id="name" required>
+            <input type="number" placeholder="Age" id="age" required>
+            <input type="text" placeholder="Medical Conditions" id="conditions">
+            <input type="text" placeholder="Allergies" id="allergies">
+            <input type="text" placeholder="Emergency Contact" id="contact" required>
+            <button type="submit">Save Profile</button>
+        </form>
+        <button class="backBtn" onclick="showScreen('home')">Back</button>
+    </section>
+
+    <!-- Emergency Info Screen -->
+    <section id="emergency" class="screen">
+        <h2>Emergency Info</h2>
+        <div id="criticalMode">
+            <h3>Critical Mode</h3>
+            <p id="criticalInfo">No profile saved yet.</p>
+        </div>
+        <div id="fullMode">
+            <h3>Full Mode</h3>
+            <p id="fullInfo">No profile saved yet.</p>
+        </div>
+        <button class="backBtn" onclick="showScreen('home')">Back</button>
+    </section>
+
+    <!-- AI Advice Screen -->
+    <section id="aiAdvice" class="screen">
+        <h2>AI Advice</h2>
+        <div id="aiContent">
+            <p>Stay hydrated and follow emergency guidelines.</p>
+        </div>
+        <button class="backBtn" onclick="showScreen('home')">Back</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
